@@ -1,0 +1,46 @@
+# PA-AAS Template Pack 0.1-draft — manifest(목차)  ※ Draft(초안) — 합의 전
+# 생성기가 쓴 파일이다. 손으로 고치지 않는다.
+pack:
+  name: PA-AAS Template Pack
+  version: "0.1-draft"
+  date: "2026-12-03"
+  status: draft
+  author: "TTA (Telecommunications Technology Association, 한국정보통신기술협회)"
+  repository: "https://github.com/aas-kr/pa-aas"
+  metamodel: "IEC 63278-1 / IDTA-01001 Part 1 V3.0"
+
+# ① Submodel templates(서브모델 서식) — 원본을 고치지 않고 출처 · 판 · sha256을 고정한다
+templates:
+  - {idShort: DigitalNameplate, origin: IDTA, smt: "02006", version: "3.0", semanticId: "https://admin-shell.io/idta/nameplate/3/0/Nameplate", file: "templates/IDTA-02006_DigitalNameplate_3.0.json", sha256: "c2358c18c1d908f943aba76575aec19bb010454d78389ca6bd43f0e5dbae025c", source: "admin-shell-io/submodel-templates published/Digital nameplate/3/0/1/IDTA 02006-3-0-1_Template_Digital Nameplate.json", license: "CC-BY-4.0"}
+  - {idShort: TechnicalData, origin: IDTA, smt: "02003", version: "2.0", semanticId: "0173-1#01-AHX837#002", file: "templates/IDTA-02003_TechnicalData_2.0.json", sha256: "97aac6192b2657e4a03a2204ecd167494252129b03e58838453e3f1d0abefb6a", source: "admin-shell-io/submodel-templates published/Technical_Data/2/0/1/IDTA 02003_2-0-1_Template_TechnicalData.json", license: "CC-BY-4.0"}
+  - {idShort: AssetLocation, origin: IDTA, smt: "02045", version: "1.0", semanticId: "https://admin-shell.io/idta/smt/assetlocation/1/0", file: "templates/IDTA-02045_AssetLocation_1.0.json", sha256: "824a0f5193d03717f2998b04003fcb3a15251dcc9e38eef3da4c6bcf3bde321f", source: "admin-shell-io/submodel-templates published/Data Model for Asset Location/1/0/1/IDTA 02045-1-0-1_Template_DataModelForAssetLocation.json", license: "CC-BY-4.0"}
+  - {idShort: HierarchicalStructures, origin: IDTA, smt: "02011", version: "1.1", semanticId: "https://admin-shell.io/idta/HierarchicalStructures/1/1/Submodel", file: "templates/IDTA-02011_HierarchicalStructures_1.1.json", sha256: "a0f7e772983c430ba8bf9d7b062015d7ff4f90e5551fec1e5a2617d8993de1de", source: "admin-shell-io/submodel-templates published/Hierarchical Structures enabling Bills of Material/1/1/1/IDTA 02011-1-1-1_Template_HSEBoM.json", license: "CC-BY-4.0"}
+  - {idShort: AssetInterfacesDescription, origin: IDTA, smt: "02017", version: "1.1", semanticId: "https://admin-shell.io/idta/AssetInterfacesDescription/1/1/Submodel", file: "templates/IDTA-02017_AssetInterfacesDescription_1.1.json", sha256: "62ff4811904551d4f0b7611c9c0068371f11ec5955e0110bef94f24dce2df4c5", source: "admin-shell-io/submodel-templates published/Asset Interfaces Description/1/1/IDTA 02017-1-1_Template_Asset Interfaces Description.json", license: "CC-BY-4.0"}
+  - {idShort: AssetInterfacesMappingConfiguration, origin: IDTA, smt: "02027", version: "2.0", semanticId: "https://admin-shell.io/idta/AssetInterfacesMappingConfiguration/2/0/Submodel", file: "templates/IDTA-02027_AssetInterfacesMappingConfiguration_2.0.json", sha256: "2d6699e52f002ed98eee26a9313e43d57bddff62d30263e944d636912a711c8b", source: "admin-shell-io/submodel-templates published/Asset Interfaces Mapping Configuration/2/0/1/IDTA 02027_Template_AIMC.json", license: "CC-BY-4.0"}
+  - {idShort: OperationalData, origin: KOSMO, smt: null, version: "1.0", semanticId: "https://www.smart-factory.kr/ids/cd/OperationalData/1/0", file: null, note: "사본 없음 — 식별자만 참조"}
+
+# ② Data dictionary(데이터 사전)
+dictionary:
+  dir: dictionary/
+  name: PA-AAS Data Dictionary
+  release: "v0.1"
+  generated: "2026-12-03"
+  namespace: "https://aas.tta.or.kr/"
+  namespace_confirmed: false
+  rows: 283
+  concept_descriptions: 305
+  mapping_rows: 544
+  files: 314
+  table: dictionary/dictionary.csv
+  environment: dictionary/environment.json
+  aasx: null   # AASX Package Explorer 점검 뒤에 넣는다
+  index: dictionary/index.json
+  validation: "aas-core3.0 1.1.4 — violations 0"
+
+# 이 판에 넣지 않은 것 — 합의한 뒤 넣는다
+not_included:
+  - profile rules(프로파일 규칙)
+  - checker(검사기)
+  - examples(예시)
+  - authoring guide(작성 가이드)
+  - dictionary AASX package(사전의 AASX 패키지) — AASX Package Explorer 점검 뒤

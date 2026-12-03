@@ -1,0 +1,59 @@
+{
+  "category": "PROPERTY",
+  "idShort": "ProductCode",
+  "administration": {
+    "version": "1",
+    "revision": "0"
+  },
+  "id": "https://aas.tta.or.kr/ids/cd/ProductCode/1/0",
+  "embeddedDataSpecifications": [
+    {
+      "dataSpecification": {
+        "type": "ExternalReference",
+        "keys": [
+          {
+            "type": "GlobalReference",
+            "value": "https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0"
+          }
+        ]
+      },
+      "dataSpecificationContent": {
+        "preferredName": [
+          {
+            "language": "en",
+            "text": "Product code"
+          },
+          {
+            "language": "ko",
+            "text": "제품 코드"
+          }
+        ],
+        "sourceOfDefinition": "TTA PA-AAS data dictionary (compatible with the KOSMO reference model)",
+        "dataType": "STRING",
+        "definition": [
+          {
+            "language": "en",
+            "text": "Code that identifies the product item in in-house systems, such as an item code or an ERP number."
+          },
+          {
+            "language": "ko",
+            "text": "사내 시스템에서 제품 품목을 식별하는 코드(품목 코드, ERP 번호 등)."
+          }
+        ],
+        "modelType": "DataSpecificationIec61360"
+      }
+    }
+  ],
+  "isCaseOf": [
+    {
+      "type": "ExternalReference",
+      "keys": [
+        {
+          "type": "GlobalReference",
+          "value": "https://www.smart-factory.kr/ids/cd/ProductCode/1/0"
+        }
+      ]
+    }
+  ],
+  "modelType": "ConceptDescription"
+}
