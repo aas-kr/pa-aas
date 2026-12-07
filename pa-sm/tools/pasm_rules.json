@@ -1,0 +1,354 @@
+{
+ "AutonomyProfile": {
+  "ko": "자율성 프로파일",
+  "semanticId": "https://aas.tta.or.kr/ids/sm/AutonomyProfile/0/1",
+  "prefix": "AP",
+  "rules": [
+   {
+    "code": "AP-R1",
+    "level": "error",
+    "kind": "unique",
+    "path": "AutonomyGrants",
+    "field": "GrantId",
+    "text": "GrantId는 한 서브모델 안에서 유일하다"
+   },
+   {
+    "code": "AP-R2",
+    "level": "error",
+    "kind": "require_any",
+    "path": "AutonomyGrants",
+    "fields": [
+     "ScopeRef",
+     "ScopeDescription"
+    ],
+    "text": "권한 한 건에는 ScopeRef와 ScopeDescription 중 하나 이상이 있다"
+   },
+   {
+    "code": "AP-R3",
+    "level": "error",
+    "kind": "require_if",
+    "path": "AutonomyGrants",
+    "field": "ExecutionAuthority",
+    "values": [
+     "Conditional"
+    ],
+    "require": [
+     "ConditionRefs"
+    ],
+    "text": "ExecutionAuthority가 Conditional이면 ConditionRefs가 1건 이상 있다"
+   },
+   {
+    "code": "AP-R4",
+    "level": "error",
+    "kind": "require_if",
+    "path": "AutonomyGrants",
+    "field": "ExecutionAuthority",
+    "values": [
+     "Conditional",
+     "Autonomous"
+    ],
+    "require": [
+     "EnvelopeRef"
+    ],
+    "text": "ExecutionAuthority가 Conditional 또는 Autonomous이면 EnvelopeRef가 있다"
+   },
+   {
+    "code": "AP-R5",
+    "level": "error",
+    "kind": "require_if",
+    "path": "AutonomyGrants",
+    "field": "ExecutionAuthority",
+    "values": [
+     "ApprovalRequired"
+    ],
+    "require": [
+     "ApproverRole"
+    ],
+    "text": "ExecutionAuthority가 ApprovalRequired이면 ApproverRole이 있다"
+   },
+   {
+    "code": "AP-R6",
+    "level": "error",
+    "kind": "order_le",
+    "path": "AutonomyGrants",
+    "a": "ExecutionAuthority",
+    "b": "FallbackAuthority",
+    "order": [
+     "Advisory",
+     "ApprovalRequired",
+     "Conditional",
+     "Autonomous"
+    ],
+    "text": "FallbackAuthority는 ExecutionAuthority보다 높은 권한일 수 없다"
+   },
+   {
+    "code": "AP-R10",
+    "level": "error",
+    "kind": "approved_complete",
+    "status": "ProfileStatus",
+    "text": "임시값(Provisional=true)이나 미정 값이 있으면 Approved가 될 수 없다"
+   }
+  ]
+ },
+ "InferenceContext": {
+  "ko": "학습·추론 컨텍스트",
+  "semanticId": "https://aas.tta.or.kr/ids/sm/InferenceContext/0/1",
+  "prefix": "IC",
+  "rules": [
+   {
+    "code": "IC-R1",
+    "level": "error",
+    "kind": "unique",
+    "path": "InferenceBindings",
+    "field": "BindingId",
+    "text": "BindingId는 한 서브모델 안에서 유일하다"
+   },
+   {
+    "code": "IC-R2",
+    "level": "error",
+    "kind": "require_if",
+    "path": "Calibration",
+    "field": "CalibrationStatus",
+    "values": [
+     "Valid"
+    ],
+    "require": [
+     "CalibratedAt"
+    ],
+    "text": "CalibrationStatus가 Valid이면 CalibratedAt이 있다"
+   },
+   {
+    "code": "IC-R3",
+    "level": "error",
+    "kind": "unique",
+    "path": "SimToRealGaps",
+    "field": "GapId",
+    "text": "GapId는 한 서브모델 안에서 유일하다"
+   },
+   {
+    "code": "IC-R4",
+    "level": "error",
+    "kind": "cd_unit",
+    "path": "SimToRealGaps",
+    "ref": "GapQuantity",
+    "text": "GapQuantity는 단위가 있는 개념설명을 가리킨다(파일 안에서 찾을 수 없으면 경고)"
+   },
+   {
+    "code": "IC-R5",
+    "level": "error",
+    "kind": "within",
+    "path": "SimToRealGaps",
+    "value": "MeasuredGap",
+    "range": "AcceptableGap",
+    "text": "MeasuredGap이 AcceptableGap을 벗어나면 오류"
+   },
+   {
+    "code": "IC-R10",
+    "level": "error",
+    "kind": "approved_complete",
+    "status": "ContextStatus",
+    "text": "임시값(Provisional=true)이나 미정 값이 있으면 Approved가 될 수 없다"
+   }
+  ]
+ },
+ "CollaborationProtocol": {
+  "ko": "협업 프로토콜",
+  "semanticId": "https://aas.tta.or.kr/ids/sm/CollaborationProtocol/0/1",
+  "prefix": "CP",
+  "rules": [
+   {
+    "code": "CP-R1",
+    "level": "error",
+    "kind": "unique",
+    "path": "SharedResources",
+    "field": "ResourceId",
+    "text": "ResourceId는 한 서브모델 안에서 유일하다"
+   },
+   {
+    "code": "CP-R2",
+    "level": "warning",
+    "kind": "require_if",
+    "path": "SharedResources",
+    "field": "AccessMode",
+    "values": [
+     "Exclusive"
+    ],
+    "require": [
+     "MaxHoldDuration"
+    ],
+    "text": "AccessMode가 Exclusive이면 MaxHoldDuration을 적는다(없으면 경고)"
+   },
+   {
+    "code": "CP-R3",
+    "level": "warning",
+    "kind": "require_if",
+    "path": "SharedResources",
+    "field": "AccessMode",
+    "values": [
+     "Shared"
+    ],
+    "require": [
+     "SeparationConstraintRefs"
+    ],
+    "text": "AccessMode가 Shared이면 SeparationConstraintRefs를 적는다(없으면 경고)"
+   },
+   {
+    "code": "CP-R4",
+    "level": "error",
+    "kind": "unique",
+    "path": "Handovers",
+    "field": "HandoverId",
+    "text": "HandoverId는 한 서브모델 안에서 유일하다"
+   },
+   {
+    "code": "CP-R5",
+    "level": "error",
+    "kind": "require_any",
+    "path": "Handovers",
+    "fields": [
+     "CounterpartRef",
+     "CounterpartRole"
+    ],
+    "text": "인계 한 건에는 CounterpartRef와 CounterpartRole 중 하나 이상이 있다"
+   },
+   {
+    "code": "CP-R6",
+    "level": "error",
+    "kind": "require_if",
+    "path": "Handovers",
+    "field": "AcknowledgementRequired",
+    "values": [
+     "true"
+    ],
+    "require": [
+     "AcknowledgementTimeout",
+     "OnTimeout"
+    ],
+    "text": "AcknowledgementRequired가 true이면 AcknowledgementTimeout과 OnTimeout이 있다"
+   },
+   {
+    "code": "CP-R10",
+    "level": "error",
+    "kind": "approved_complete",
+    "status": "ProtocolStatus",
+    "text": "임시값(Provisional=true)이나 미정 값이 있으면 Approved가 될 수 없다"
+   }
+  ]
+ },
+ "TaskInstruction": {
+  "ko": "자연어 작업지시",
+  "semanticId": "https://aas.tta.or.kr/ids/sm/TaskInstruction/0/1",
+  "prefix": "TI",
+  "rules": [
+   {
+    "code": "TI-R1",
+    "level": "error",
+    "kind": "unique",
+    "path": "GroundableTasks",
+    "field": "TaskType",
+    "text": "TaskType은 한 서브모델 안에서 유일하다"
+   },
+   {
+    "code": "TI-R2",
+    "level": "error",
+    "kind": "unique",
+    "path": "GroundableTasks/*/RequiredSlots",
+    "field": null,
+    "text": "한 작업 유형 안에서 RequiredSlot 이름은 겹치지 않는다"
+   },
+   {
+    "code": "TI-R3",
+    "level": "error",
+    "kind": "unique",
+    "path": "AcceptedLanguages",
+    "field": null,
+    "text": "AcceptedLanguage는 겹치지 않는다"
+   },
+   {
+    "code": "TI-R10",
+    "level": "error",
+    "kind": "approved_complete",
+    "status": "GroundingStatus",
+    "text": "임시값(Provisional=true)이나 미정 값이 있으면 Approved가 될 수 없다"
+   }
+  ]
+ },
+ "ContinualLearning": {
+  "ko": "연속 학습",
+  "semanticId": "https://aas.tta.or.kr/ids/sm/ContinualLearning/0/1",
+  "prefix": "CL",
+  "rules": [
+   {
+    "code": "CL-R1",
+    "level": "error",
+    "kind": "unique",
+    "path": "ExperienceSources",
+    "field": "SourceId",
+    "text": "SourceId는 한 서브모델 안에서 유일하다"
+   },
+   {
+    "code": "CL-R2",
+    "level": "error",
+    "kind": "require_any",
+    "path": "ExperienceSources",
+    "fields": [
+     "StateRef",
+     "ActionRef",
+     "OutcomeRef"
+    ],
+    "text": "기록 출처 한 건에는 StateRef, ActionRef, OutcomeRef 중 하나 이상이 있다"
+   },
+   {
+    "code": "CL-R3",
+    "level": "error",
+    "kind": "unique",
+    "path": "ModelTransitions",
+    "field": "TransitionId",
+    "text": "TransitionId는 한 서브모델 안에서 유일하다"
+   },
+   {
+    "code": "CL-R4",
+    "level": "error",
+    "kind": "require_if",
+    "path": "ModelTransitions",
+    "field": "TransitionType",
+    "values": [
+     "Promotion",
+     "Rejection"
+    ],
+    "require": [
+     "CandidateModelRef"
+    ],
+    "text": "TransitionType이 Promotion 또는 Rejection이면 CandidateModelRef가 있다"
+   },
+   {
+    "code": "CL-R5",
+    "level": "error",
+    "kind": "require_if",
+    "path": "ModelTransitions",
+    "field": "TransitionType",
+    "values": [
+     "Rollback"
+    ],
+    "require": [
+     "RollbackTargetRef"
+    ],
+    "text": "TransitionType이 Rollback이면 RollbackTargetRef가 있다"
+   },
+   {
+    "code": "CL-R6",
+    "level": "error",
+    "kind": "require_if",
+    "path": "ModelTransitions",
+    "field": "TransitionType",
+    "values": [
+     "Promotion"
+    ],
+    "require": [
+     "ValidationEvidenceRefs"
+    ],
+    "text": "TransitionType이 Promotion이면 ValidationEvidenceRefs가 1건 이상 있다"
+   }
+  ]
+ }
+}

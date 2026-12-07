@@ -1,4 +1,6 @@
-# templates — Submodel templates(서브모델 서식)
+# common-sm — Common submodels(공통 서브모델)의 서식
+
+설비의 AAS에 공통으로 들어가는 서브모델의 서식이다. 새로 만들지 않고 이미 발표된 서식을 그대로 쓴다. PA 특화 서브모델은 `../pa-sm/`에 따로 있다.
 
 IDTA(Industrial Digital Twin Association)가 발표한 Submodel template(서브모델 서식) 6종의 **원본 그대로**다. 내용을 고치지 않았고 File name(파일 이름)만 짧게 바꿨다. 아래 sha256으로 원본과 같은지 확인할 수 있다.
 
@@ -18,3 +20,4 @@ IDTA(Industrial Digital Twin Association)가 발표한 Submodel template(서브�
 - **OperationalData(운영 데이터)**: IDTA에 해당 서식이 없어 KOSMO Reference model(참조모델)의 식별자를 쓴다. 재사용 조건을 확인하지 못해 **사본을 넣지 않았다** — 식별자만 `../manifest.yaml`에 적었다
 - AID(Asset Interfaces Description)는 서식 파일이 서브모델 1/1, 안쪽 요소 1/0으로 섞여 있다(원본 그대로). 원본 저장소에는 1/1 폴더 말고 1/1/1 · 1/1/2 폴더도 있으며, 이 팩의 파일은 1/1 폴더의 것이다
 - 국내에서 더 요구하는 것은 서식을 고치지 않고 Profile rule(프로파일 규칙)로 얹는다 — 규칙은 이 판에 들어 있지 않다
+- 지금 들어 있는 것은 전북대 P존의 설비 AAS가 쓰는 서브모델 7종이다. 과제가 정한 공통 서브모델 8종(자산식별 · 공정능력 · 운영 데이터 · 수명주기 · 품질 · 예지보전 · 에너지 · 안전규제)을 모두 덮지는 않는다 — 수명주기 · 예지보전 등은 이 판에 없다
