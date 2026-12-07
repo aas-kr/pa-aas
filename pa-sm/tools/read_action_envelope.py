@@ -11,11 +11,11 @@
         허용범위 상태가 Approved가 아니면 판정하지 않는다(초안으로 시험하려면 --allow-draft).
 
 이 파일은 "이렇게 읽으면 된다"를 보여 주는 예제다. 실제 안전 게이트나 런타임 감시에 그대로 쓰지 않는다.
-식별자 주소(https://aas.tta.or.kr/...)는 가안이므로 아래 SM_SEM 한 곳만 고치면 되게 했다.
+식별자 주소(https://aas.tta.or.kr/...)는 2026-12-07에 확정했다. 주소는 아래 SM_SEM 한 곳에 둔다.
 """
 import csv, io, json, sys, zipfile
 
-SM_SEM = 'https://aas.tta.or.kr/ids/sm/ActionEnvelope/0/1'   # 서브모델 semanticId (가안)
+SM_SEM = 'https://aas.tta.or.kr/ids/sm/ActionEnvelope/0/1'   # 서브모델 semanticId (주소 확정 2026-12-07)
 
 
 def load(path):
