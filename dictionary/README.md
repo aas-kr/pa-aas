@@ -5,11 +5,11 @@
 전북 Physical AI project(피지컬AI 과제)의 PA-AAS Submodel pack(서브모델 팩)에서 쓰는 **Data dictionary(데이터 사전)** 이다. IEC CDD(IEC Common Data Dictionary, IEC 61360)와는 다른 것이며, 줄여서 CDD라고 부르지 않는다. Dictionary(사전)의 Row(줄) 하나가 Kind of value(값의 종류) 하나이고, 그 한 줄이 AAS(Asset Administration Shell, 자산관리셸)의 Concept Description(CD, 개념설명) 하나다.
 어느 공정 · 위치 · Channel(채널)의 값인지는 사전이 아니라 AAS 안의 자리(상위 SubmodelElementCollection(SMC, 묶음) · SubmodelElement(요소)의 이름)와 AIMC(Asset Interfaces Mapping Configuration, 매핑 구성) · Channel profile(채널 프로파일)이 맡는다.
 
-Generated(생성일) 2026-12-03. 
+Generated(생성일) 2026-12-07. 
 Status(상태): **Draft(초안) — 합의 전. Identifier(식별자)와 Definition(뜻풀이)이 바뀔 수 있다.**
 Source(원천): 전북대 P존 AASX 2026-09-29 전체본 86개. Source identifier(원천 식별자) 535종(전북대 자체 · KOSMO 주소)을 값의 종류 기준으로 283줄로 정리했다.
 
-> ⚠ **TTA identifier namespace(식별자 네임스페이스) `https://aas.tta.or.kr/`는 Provisional(가안)** 이며, 확정되면 식별자가 바뀔 수 있으므로 시스템에 고정해 넣지 말 것.
+> **TTA identifier namespace(식별자 네임스페이스) `https://aas.tta.or.kr/` — Confirmed(확정, 2026-12-07).** 판 표기는 초안 기간 동안 모두 `0/1`이다. 사전의 줄(이름 · 뜻풀이)은 초안이라 합의 과정에서 바뀔 수 있다.
 
 ## Contents(들어 있는 것)
 
@@ -56,6 +56,11 @@ Concept Description의 내용은 IDTA-01003-a(Part 3a, IEC 61360 데이터 사�
    - KOSMO 주소의 식별자는 지금 모두 TTA 식별자로 내고, KOSMO 공개본에 같은 뜻의 식별자가 있으면 Concept Description의 `isCaseOf`에 적는다. **KOSMO 공개본과 정의가 같은 항목은 KOSMO의 정본 목록과 재사용 조건이 확인되면 KOSMO 식별자로 바꾼다**(2026-12-02 결정, 그때까지 지금 방식 유지).
 3. **같은 판에서는 내용을 바꾸지 않는다.** 뜻 · 단위 · Data type(값 종류)이 바뀌면 판을 올려 새 식별자로 낸다. 오타 · 번역 보강은 개정만 올린다. Deprecated(폐기)해도 지우지 않는다.
 4. 값 목록의 값은 `<항목 식별자>/value/<값>` 으로 식별한다.
+5. **TTA 식별자는 모두 같은 모양으로 쓴다** (2026-12-07): `https://aas.tta.or.kr/ids/<갈래>/<이름>/<판>/<개정>` , 그 아래 것은 `…/<판>/<개정>/<하위 이름>`.
+   - 갈래: `cd` 값의 종류(이 사전) · `sm` 서브모델과 그 요소 · `smt` 서브모델 서식 · `onto` 온톨로지와 그 개념 · `aas` · `asset` 예시용 셸과 자산.
+   - **초안 기간의 판 표기는 모두 `0/1`(= v0.1)이다.** 사전 · PA 특화 서브모델 · 온톨로지가 같은 표기를 쓴다.
+   - `https`로 쓰고, 대소문자를 바꾸지 않으며, 끝에 `/`를 붙이지 않는다 — `semanticId`는 글자 그대로 같아야 같은 뜻이다.
+   - 현장의 자산 · 채널 · 규칙은 TTA 주소가 아니라 그 기관의 주소로 낸다.
 
 ## Columns(열) — dictionary.csv
 

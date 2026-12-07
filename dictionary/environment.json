@@ -4,10 +4,10 @@
       "category": "PROPERTY",
       "idShort": "EquipmentState",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/EquipmentState/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/EquipmentState/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -63,10 +63,10 @@
       "category": "PROPERTY",
       "idShort": "RunState",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/RunState/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/RunState/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -111,10 +111,10 @@
       "category": "PROPERTY",
       "idShort": "OperatingMode",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/OperatingMode/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/OperatingMode/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -159,10 +159,10 @@
       "category": "PROPERTY",
       "idShort": "ProductionState",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/ProductionState/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/ProductionState/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -207,10 +207,10 @@
       "category": "PROPERTY",
       "idShort": "ProductionEvent",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/ProductionEvent/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/ProductionEvent/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -254,7 +254,7 @@
                     "keys": [
                       {
                         "type": "GlobalReference",
-                        "value": "https://aas.tta.or.kr/ids/cd/ProductionEvent/1/0/value/1"
+                        "value": "https://aas.tta.or.kr/ids/cd/ProductionEvent/0/1/value/1"
                       }
                     ]
                   }
@@ -266,7 +266,7 @@
                     "keys": [
                       {
                         "type": "GlobalReference",
-                        "value": "https://aas.tta.or.kr/ids/cd/ProductionEvent/1/0/value/2"
+                        "value": "https://aas.tta.or.kr/ids/cd/ProductionEvent/0/1/value/2"
                       }
                     ]
                   }
@@ -283,10 +283,10 @@
       "category": "VALUE",
       "idShort": "ProductionEvent_Value_1",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/ProductionEvent/1/0/value/1",
+      "id": "https://aas.tta.or.kr/ids/cd/ProductionEvent/0/1/value/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -321,10 +321,10 @@
       "category": "VALUE",
       "idShort": "ProductionEvent_Value_2",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/ProductionEvent/1/0/value/2",
+      "id": "https://aas.tta.or.kr/ids/cd/ProductionEvent/0/1/value/2",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -359,10 +359,10 @@
       "category": "PROPERTY",
       "idShort": "AlarmState",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/AlarmState/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/AlarmState/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -406,7 +406,7 @@
                     "keys": [
                       {
                         "type": "GlobalReference",
-                        "value": "https://aas.tta.or.kr/ids/cd/AlarmState/1/0/value/0"
+                        "value": "https://aas.tta.or.kr/ids/cd/AlarmState/0/1/value/0"
                       }
                     ]
                   }
@@ -418,7 +418,7 @@
                     "keys": [
                       {
                         "type": "GlobalReference",
-                        "value": "https://aas.tta.or.kr/ids/cd/AlarmState/1/0/value/1"
+                        "value": "https://aas.tta.or.kr/ids/cd/AlarmState/0/1/value/1"
                       }
                     ]
                   }
@@ -430,7 +430,7 @@
                     "keys": [
                       {
                         "type": "GlobalReference",
-                        "value": "https://aas.tta.or.kr/ids/cd/AlarmState/1/0/value/2"
+                        "value": "https://aas.tta.or.kr/ids/cd/AlarmState/0/1/value/2"
                       }
                     ]
                   }
@@ -447,10 +447,10 @@
       "category": "VALUE",
       "idShort": "AlarmState_Value_0",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/AlarmState/1/0/value/0",
+      "id": "https://aas.tta.or.kr/ids/cd/AlarmState/0/1/value/0",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -485,10 +485,10 @@
       "category": "VALUE",
       "idShort": "AlarmState_Value_1",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/AlarmState/1/0/value/1",
+      "id": "https://aas.tta.or.kr/ids/cd/AlarmState/0/1/value/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -523,10 +523,10 @@
       "category": "VALUE",
       "idShort": "AlarmState_Value_2",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/AlarmState/1/0/value/2",
+      "id": "https://aas.tta.or.kr/ids/cd/AlarmState/0/1/value/2",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -561,10 +561,10 @@
       "category": "PROPERTY",
       "idShort": "AlarmCode",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/AlarmCode/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/AlarmCode/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -620,10 +620,10 @@
       "category": "PROPERTY",
       "idShort": "OperatingTimeType",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/OperatingTimeType/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/OperatingTimeType/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -667,7 +667,7 @@
                     "keys": [
                       {
                         "type": "GlobalReference",
-                        "value": "https://aas.tta.or.kr/ids/cd/OperatingTimeType/1/0/value/1"
+                        "value": "https://aas.tta.or.kr/ids/cd/OperatingTimeType/0/1/value/1"
                       }
                     ]
                   }
@@ -679,7 +679,7 @@
                     "keys": [
                       {
                         "type": "GlobalReference",
-                        "value": "https://aas.tta.or.kr/ids/cd/OperatingTimeType/1/0/value/2"
+                        "value": "https://aas.tta.or.kr/ids/cd/OperatingTimeType/0/1/value/2"
                       }
                     ]
                   }
@@ -691,7 +691,7 @@
                     "keys": [
                       {
                         "type": "GlobalReference",
-                        "value": "https://aas.tta.or.kr/ids/cd/OperatingTimeType/1/0/value/3"
+                        "value": "https://aas.tta.or.kr/ids/cd/OperatingTimeType/0/1/value/3"
                       }
                     ]
                   }
@@ -708,10 +708,10 @@
       "category": "VALUE",
       "idShort": "OperatingTimeType_Value_1",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/OperatingTimeType/1/0/value/1",
+      "id": "https://aas.tta.or.kr/ids/cd/OperatingTimeType/0/1/value/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -746,10 +746,10 @@
       "category": "VALUE",
       "idShort": "OperatingTimeType_Value_2",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/OperatingTimeType/1/0/value/2",
+      "id": "https://aas.tta.or.kr/ids/cd/OperatingTimeType/0/1/value/2",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -784,10 +784,10 @@
       "category": "VALUE",
       "idShort": "OperatingTimeType_Value_3",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/OperatingTimeType/1/0/value/3",
+      "id": "https://aas.tta.or.kr/ids/cd/OperatingTimeType/0/1/value/3",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -822,10 +822,10 @@
       "category": "PROPERTY",
       "idShort": "RunTime",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/RunTime/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/RunTime/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -871,10 +871,10 @@
       "category": "PROPERTY",
       "idShort": "IdleTime",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/IdleTime/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/IdleTime/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -920,10 +920,10 @@
       "category": "PROPERTY",
       "idShort": "AlarmTime",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/AlarmTime/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/AlarmTime/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -969,10 +969,10 @@
       "category": "PROPERTY",
       "idShort": "StepNumber",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/StepNumber/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/StepNumber/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -1017,10 +1017,10 @@
       "category": "PROPERTY",
       "idShort": "AxisMoving",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/AxisMoving/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/AxisMoving/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -1065,10 +1065,10 @@
       "category": "PROPERTY",
       "idShort": "NavigationStatus",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/NavigationStatus/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/NavigationStatus/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -1113,10 +1113,10 @@
       "category": "PROPERTY",
       "idShort": "MobileRobotPositionState",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/MobileRobotPositionState/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/MobileRobotPositionState/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -1161,10 +1161,10 @@
       "category": "PROPERTY",
       "idShort": "RobotCode",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/RobotCode/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/RobotCode/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -1209,10 +1209,10 @@
       "category": "PROPERTY",
       "idShort": "TeachPositionNumber",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/TeachPositionNumber/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/TeachPositionNumber/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -1257,10 +1257,10 @@
       "category": "PROPERTY",
       "idShort": "PlanQuantity",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/PlanQuantity/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/PlanQuantity/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -1305,10 +1305,10 @@
       "category": "PROPERTY",
       "idShort": "ProducedQuantity",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/ProducedQuantity/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/ProducedQuantity/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -1353,10 +1353,10 @@
       "category": "PROPERTY",
       "idShort": "ProductionSequence",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/ProductionSequence/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/ProductionSequence/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -1401,10 +1401,10 @@
       "category": "PROPERTY",
       "idShort": "WorkOrderNumber",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/WorkOrderNumber/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/WorkOrderNumber/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -1449,10 +1449,10 @@
       "category": "PROPERTY",
       "idShort": "RecipeCode",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/RecipeCode/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/RecipeCode/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -1497,10 +1497,10 @@
       "category": "PROPERTY",
       "idShort": "ProductCode",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/ProductCode/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/ProductCode/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -1556,10 +1556,10 @@
       "category": "PROPERTY",
       "idShort": "ProductType",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/ProductType/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/ProductType/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -1615,10 +1615,10 @@
       "category": "PROPERTY",
       "idShort": "MaterialCode",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/MaterialCode/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/MaterialCode/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -1663,10 +1663,10 @@
       "category": "PROPERTY",
       "idShort": "MaterialState",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/MaterialState/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/MaterialState/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -1710,7 +1710,7 @@
                     "keys": [
                       {
                         "type": "GlobalReference",
-                        "value": "https://aas.tta.or.kr/ids/cd/MaterialState/1/0/value/0"
+                        "value": "https://aas.tta.or.kr/ids/cd/MaterialState/0/1/value/0"
                       }
                     ]
                   }
@@ -1722,7 +1722,7 @@
                     "keys": [
                       {
                         "type": "GlobalReference",
-                        "value": "https://aas.tta.or.kr/ids/cd/MaterialState/1/0/value/1"
+                        "value": "https://aas.tta.or.kr/ids/cd/MaterialState/0/1/value/1"
                       }
                     ]
                   }
@@ -1734,7 +1734,7 @@
                     "keys": [
                       {
                         "type": "GlobalReference",
-                        "value": "https://aas.tta.or.kr/ids/cd/MaterialState/1/0/value/2"
+                        "value": "https://aas.tta.or.kr/ids/cd/MaterialState/0/1/value/2"
                       }
                     ]
                   }
@@ -1746,7 +1746,7 @@
                     "keys": [
                       {
                         "type": "GlobalReference",
-                        "value": "https://aas.tta.or.kr/ids/cd/MaterialState/1/0/value/3"
+                        "value": "https://aas.tta.or.kr/ids/cd/MaterialState/0/1/value/3"
                       }
                     ]
                   }
@@ -1763,10 +1763,10 @@
       "category": "VALUE",
       "idShort": "MaterialState_Value_0",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/MaterialState/1/0/value/0",
+      "id": "https://aas.tta.or.kr/ids/cd/MaterialState/0/1/value/0",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -1801,10 +1801,10 @@
       "category": "VALUE",
       "idShort": "MaterialState_Value_1",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/MaterialState/1/0/value/1",
+      "id": "https://aas.tta.or.kr/ids/cd/MaterialState/0/1/value/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -1839,10 +1839,10 @@
       "category": "VALUE",
       "idShort": "MaterialState_Value_2",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/MaterialState/1/0/value/2",
+      "id": "https://aas.tta.or.kr/ids/cd/MaterialState/0/1/value/2",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -1877,10 +1877,10 @@
       "category": "VALUE",
       "idShort": "MaterialState_Value_3",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/MaterialState/1/0/value/3",
+      "id": "https://aas.tta.or.kr/ids/cd/MaterialState/0/1/value/3",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -1915,10 +1915,10 @@
       "category": "PROPERTY",
       "idShort": "ProductionResultCode",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/ProductionResultCode/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/ProductionResultCode/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -1963,10 +1963,10 @@
       "category": "PROPERTY",
       "idShort": "InspectionResult",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/InspectionResult/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/InspectionResult/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -2010,7 +2010,7 @@
                     "keys": [
                       {
                         "type": "GlobalReference",
-                        "value": "https://aas.tta.or.kr/ids/cd/InspectionResult/1/0/value/1"
+                        "value": "https://aas.tta.or.kr/ids/cd/InspectionResult/0/1/value/1"
                       }
                     ]
                   }
@@ -2022,7 +2022,7 @@
                     "keys": [
                       {
                         "type": "GlobalReference",
-                        "value": "https://aas.tta.or.kr/ids/cd/InspectionResult/1/0/value/2"
+                        "value": "https://aas.tta.or.kr/ids/cd/InspectionResult/0/1/value/2"
                       }
                     ]
                   }
@@ -2039,10 +2039,10 @@
       "category": "VALUE",
       "idShort": "InspectionResult_Value_1",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/InspectionResult/1/0/value/1",
+      "id": "https://aas.tta.or.kr/ids/cd/InspectionResult/0/1/value/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -2077,10 +2077,10 @@
       "category": "VALUE",
       "idShort": "InspectionResult_Value_2",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/InspectionResult/1/0/value/2",
+      "id": "https://aas.tta.or.kr/ids/cd/InspectionResult/0/1/value/2",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -2115,10 +2115,10 @@
       "category": "PROPERTY",
       "idShort": "InspectionCode",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/InspectionCode/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/InspectionCode/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -2163,10 +2163,10 @@
       "category": "PROPERTY",
       "idShort": "DefectCode",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/DefectCode/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/DefectCode/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -2211,10 +2211,10 @@
       "category": "PROPERTY",
       "idShort": "MeasurementPointNumber",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/MeasurementPointNumber/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/MeasurementPointNumber/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -2259,10 +2259,10 @@
       "category": "PROPERTY",
       "idShort": "VisionImageCode",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/VisionImageCode/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/VisionImageCode/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -2307,10 +2307,10 @@
       "category": "PROPERTY",
       "idShort": "VisionShotPoint",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/VisionShotPoint/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/VisionShotPoint/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -2355,10 +2355,10 @@
       "category": "PROPERTY",
       "idShort": "MarkingPosition",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/MarkingPosition/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/MarkingPosition/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -2402,7 +2402,7 @@
                     "keys": [
                       {
                         "type": "GlobalReference",
-                        "value": "https://aas.tta.or.kr/ids/cd/MarkingPosition/1/0/value/1"
+                        "value": "https://aas.tta.or.kr/ids/cd/MarkingPosition/0/1/value/1"
                       }
                     ]
                   }
@@ -2414,7 +2414,7 @@
                     "keys": [
                       {
                         "type": "GlobalReference",
-                        "value": "https://aas.tta.or.kr/ids/cd/MarkingPosition/1/0/value/2"
+                        "value": "https://aas.tta.or.kr/ids/cd/MarkingPosition/0/1/value/2"
                       }
                     ]
                   }
@@ -2426,7 +2426,7 @@
                     "keys": [
                       {
                         "type": "GlobalReference",
-                        "value": "https://aas.tta.or.kr/ids/cd/MarkingPosition/1/0/value/3"
+                        "value": "https://aas.tta.or.kr/ids/cd/MarkingPosition/0/1/value/3"
                       }
                     ]
                   }
@@ -2443,10 +2443,10 @@
       "category": "VALUE",
       "idShort": "MarkingPosition_Value_1",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/MarkingPosition/1/0/value/1",
+      "id": "https://aas.tta.or.kr/ids/cd/MarkingPosition/0/1/value/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -2481,10 +2481,10 @@
       "category": "VALUE",
       "idShort": "MarkingPosition_Value_2",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/MarkingPosition/1/0/value/2",
+      "id": "https://aas.tta.or.kr/ids/cd/MarkingPosition/0/1/value/2",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -2519,10 +2519,10 @@
       "category": "VALUE",
       "idShort": "MarkingPosition_Value_3",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/MarkingPosition/1/0/value/3",
+      "id": "https://aas.tta.or.kr/ids/cd/MarkingPosition/0/1/value/3",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -2557,10 +2557,10 @@
       "category": "PROPERTY",
       "idShort": "MarkerCode",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/MarkerCode/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/MarkerCode/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -2605,10 +2605,10 @@
       "category": "PROPERTY",
       "idShort": "MarkerProgramNumber",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/MarkerProgramNumber/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/MarkerProgramNumber/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -2653,10 +2653,10 @@
       "category": "PROPERTY",
       "idShort": "OrderReady",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/OrderReady/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/OrderReady/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -2701,10 +2701,10 @@
       "category": "PROPERTY",
       "idShort": "OrderReceived",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/OrderReceived/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/OrderReceived/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -2749,10 +2749,10 @@
       "category": "PROPERTY",
       "idShort": "CycleTime",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/CycleTime/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/CycleTime/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -2809,10 +2809,10 @@
       "category": "PROPERTY",
       "idShort": "PalletPresent",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/PalletPresent/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/PalletPresent/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -2857,10 +2857,10 @@
       "category": "PROPERTY",
       "idShort": "PalletId",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/PalletId/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/PalletId/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -2905,10 +2905,10 @@
       "category": "PROPERTY",
       "idShort": "PalletGrade",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/PalletGrade/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/PalletGrade/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -2952,7 +2952,7 @@
                     "keys": [
                       {
                         "type": "GlobalReference",
-                        "value": "https://aas.tta.or.kr/ids/cd/PalletGrade/1/0/value/FinishedGood"
+                        "value": "https://aas.tta.or.kr/ids/cd/PalletGrade/0/1/value/FinishedGood"
                       }
                     ]
                   }
@@ -2964,7 +2964,7 @@
                     "keys": [
                       {
                         "type": "GlobalReference",
-                        "value": "https://aas.tta.or.kr/ids/cd/PalletGrade/1/0/value/NG"
+                        "value": "https://aas.tta.or.kr/ids/cd/PalletGrade/0/1/value/NG"
                       }
                     ]
                   }
@@ -2976,7 +2976,7 @@
                     "keys": [
                       {
                         "type": "GlobalReference",
-                        "value": "https://aas.tta.or.kr/ids/cd/PalletGrade/1/0/value/Unknown"
+                        "value": "https://aas.tta.or.kr/ids/cd/PalletGrade/0/1/value/Unknown"
                       }
                     ]
                   }
@@ -2993,10 +2993,10 @@
       "category": "VALUE",
       "idShort": "PalletGrade_Value_FinishedGood",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/PalletGrade/1/0/value/FinishedGood",
+      "id": "https://aas.tta.or.kr/ids/cd/PalletGrade/0/1/value/FinishedGood",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -3031,10 +3031,10 @@
       "category": "VALUE",
       "idShort": "PalletGrade_Value_NG",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/PalletGrade/1/0/value/NG",
+      "id": "https://aas.tta.or.kr/ids/cd/PalletGrade/0/1/value/NG",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -3069,10 +3069,10 @@
       "category": "VALUE",
       "idShort": "PalletGrade_Value_Unknown",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/PalletGrade/1/0/value/Unknown",
+      "id": "https://aas.tta.or.kr/ids/cd/PalletGrade/0/1/value/Unknown",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -3107,10 +3107,10 @@
       "category": "PROPERTY",
       "idShort": "SlotLoadState",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/SlotLoadState/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/SlotLoadState/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -3154,7 +3154,7 @@
                     "keys": [
                       {
                         "type": "GlobalReference",
-                        "value": "https://aas.tta.or.kr/ids/cd/SlotLoadState/1/0/value/0"
+                        "value": "https://aas.tta.or.kr/ids/cd/SlotLoadState/0/1/value/0"
                       }
                     ]
                   }
@@ -3166,7 +3166,7 @@
                     "keys": [
                       {
                         "type": "GlobalReference",
-                        "value": "https://aas.tta.or.kr/ids/cd/SlotLoadState/1/0/value/1"
+                        "value": "https://aas.tta.or.kr/ids/cd/SlotLoadState/0/1/value/1"
                       }
                     ]
                   }
@@ -3178,7 +3178,7 @@
                     "keys": [
                       {
                         "type": "GlobalReference",
-                        "value": "https://aas.tta.or.kr/ids/cd/SlotLoadState/1/0/value/2"
+                        "value": "https://aas.tta.or.kr/ids/cd/SlotLoadState/0/1/value/2"
                       }
                     ]
                   }
@@ -3195,10 +3195,10 @@
       "category": "VALUE",
       "idShort": "SlotLoadState_Value_0",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/SlotLoadState/1/0/value/0",
+      "id": "https://aas.tta.or.kr/ids/cd/SlotLoadState/0/1/value/0",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -3233,10 +3233,10 @@
       "category": "VALUE",
       "idShort": "SlotLoadState_Value_1",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/SlotLoadState/1/0/value/1",
+      "id": "https://aas.tta.or.kr/ids/cd/SlotLoadState/0/1/value/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -3271,10 +3271,10 @@
       "category": "VALUE",
       "idShort": "SlotLoadState_Value_2",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/SlotLoadState/1/0/value/2",
+      "id": "https://aas.tta.or.kr/ids/cd/SlotLoadState/0/1/value/2",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -3309,10 +3309,10 @@
       "category": "PROPERTY",
       "idShort": "SlotOccupied",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/SlotOccupied/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/SlotOccupied/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -3357,10 +3357,10 @@
       "category": "PROPERTY",
       "idShort": "OccupiedSlotCount",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/OccupiedSlotCount/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/OccupiedSlotCount/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -3405,10 +3405,10 @@
       "category": "PROPERTY",
       "idShort": "OccupancyRate",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/OccupancyRate/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/OccupancyRate/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -3454,10 +3454,10 @@
       "category": "PROPERTY",
       "idShort": "StorageFull",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/StorageFull/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/StorageFull/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -3502,10 +3502,10 @@
       "category": "PROPERTY",
       "idShort": "OccupancyWord",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/OccupancyWord/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/OccupancyWord/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -3550,10 +3550,10 @@
       "category": "PROPERTY",
       "idShort": "SlotNumber",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/SlotNumber/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/SlotNumber/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -3598,10 +3598,10 @@
       "category": "PROPERTY",
       "idShort": "StorageCode",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/StorageCode/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/StorageCode/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -3646,10 +3646,10 @@
       "category": "PROPERTY",
       "idShort": "StorageSequence",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/StorageSequence/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/StorageSequence/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -3694,10 +3694,10 @@
       "category": "PROPERTY",
       "idShort": "StorageDate",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/StorageDate/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/StorageDate/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -3742,10 +3742,10 @@
       "category": "PROPERTY",
       "idShort": "StockQuantity",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/StockQuantity/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/StockQuantity/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -3790,10 +3790,10 @@
       "category": "PROPERTY",
       "idShort": "ShuttleArrived",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/ShuttleArrived/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/ShuttleArrived/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -3838,10 +3838,10 @@
       "category": "PROPERTY",
       "idShort": "TransferEvent",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/TransferEvent/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/TransferEvent/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -3885,7 +3885,7 @@
                     "keys": [
                       {
                         "type": "GlobalReference",
-                        "value": "https://aas.tta.or.kr/ids/cd/TransferEvent/1/0/value/1"
+                        "value": "https://aas.tta.or.kr/ids/cd/TransferEvent/0/1/value/1"
                       }
                     ]
                   }
@@ -3897,7 +3897,7 @@
                     "keys": [
                       {
                         "type": "GlobalReference",
-                        "value": "https://aas.tta.or.kr/ids/cd/TransferEvent/1/0/value/2"
+                        "value": "https://aas.tta.or.kr/ids/cd/TransferEvent/0/1/value/2"
                       }
                     ]
                   }
@@ -3914,10 +3914,10 @@
       "category": "VALUE",
       "idShort": "TransferEvent_Value_1",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/TransferEvent/1/0/value/1",
+      "id": "https://aas.tta.or.kr/ids/cd/TransferEvent/0/1/value/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -3952,10 +3952,10 @@
       "category": "VALUE",
       "idShort": "TransferEvent_Value_2",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/TransferEvent/1/0/value/2",
+      "id": "https://aas.tta.or.kr/ids/cd/TransferEvent/0/1/value/2",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -3990,10 +3990,10 @@
       "category": "PROPERTY",
       "idShort": "TransferQuantity",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/TransferQuantity/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/TransferQuantity/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -4038,10 +4038,10 @@
       "category": "PROPERTY",
       "idShort": "TransferDeviceId",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/TransferDeviceId/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/TransferDeviceId/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -4086,10 +4086,10 @@
       "category": "PROPERTY",
       "idShort": "TransferDeviceType",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/TransferDeviceType/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/TransferDeviceType/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -4134,10 +4134,10 @@
       "category": "PROPERTY",
       "idShort": "MobileRobotTargetStation",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/MobileRobotTargetStation/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/MobileRobotTargetStation/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -4182,10 +4182,10 @@
       "category": "PROPERTY",
       "idShort": "MobileRobotStartStation",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/MobileRobotStartStation/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/MobileRobotStartStation/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -4230,10 +4230,10 @@
       "category": "PROPERTY",
       "idShort": "AxisPosition",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/AxisPosition/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/AxisPosition/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -4288,10 +4288,10 @@
       "category": "PROPERTY",
       "idShort": "MotorPower",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/MotorPower/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/MotorPower/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -4337,10 +4337,10 @@
       "category": "PROPERTY",
       "idShort": "EffectiveLoadRatio",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/EffectiveLoadRatio/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/EffectiveLoadRatio/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -4386,10 +4386,10 @@
       "category": "PROPERTY",
       "idShort": "RegenerativeLoadRatio",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/RegenerativeLoadRatio/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/RegenerativeLoadRatio/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -4435,10 +4435,10 @@
       "category": "PROPERTY",
       "idShort": "JointAngle",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/JointAngle/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/JointAngle/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -4495,10 +4495,10 @@
       "category": "PROPERTY",
       "idShort": "JointSpeed",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/JointSpeed/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/JointSpeed/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -4544,10 +4544,10 @@
       "category": "PROPERTY",
       "idShort": "JointLoadRatio",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/JointLoadRatio/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/JointLoadRatio/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -4593,10 +4593,10 @@
       "category": "PROPERTY",
       "idShort": "JointTemperature",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/JointTemperature/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/JointTemperature/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -4662,10 +4662,10 @@
       "category": "PROPERTY",
       "idShort": "MotorCurrent",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/MotorCurrent/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/MotorCurrent/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -4722,10 +4722,10 @@
       "category": "PROPERTY",
       "idShort": "ExpectedMotorCurrent",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/ExpectedMotorCurrent/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/ExpectedMotorCurrent/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -4771,10 +4771,10 @@
       "category": "PROPERTY",
       "idShort": "MotorTemperature",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/MotorTemperature/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/MotorTemperature/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -4829,10 +4829,10 @@
       "category": "PROPERTY",
       "idShort": "TcpX",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/TcpX/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/TcpX/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -4887,10 +4887,10 @@
       "category": "PROPERTY",
       "idShort": "TcpY",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/TcpY/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/TcpY/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -4945,10 +4945,10 @@
       "category": "PROPERTY",
       "idShort": "TcpZ",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/TcpZ/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/TcpZ/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -5003,10 +5003,10 @@
       "category": "PROPERTY",
       "idShort": "TcpRx",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/TcpRx/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/TcpRx/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -5052,10 +5052,10 @@
       "category": "PROPERTY",
       "idShort": "TcpRy",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/TcpRy/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/TcpRy/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -5101,10 +5101,10 @@
       "category": "PROPERTY",
       "idShort": "TcpRz",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/TcpRz/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/TcpRz/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -5150,10 +5150,10 @@
       "category": "PROPERTY",
       "idShort": "MobileRobotPositionX",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/MobileRobotPositionX/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/MobileRobotPositionX/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -5208,10 +5208,10 @@
       "category": "PROPERTY",
       "idShort": "MobileRobotPositionY",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/MobileRobotPositionY/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/MobileRobotPositionY/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -5266,10 +5266,10 @@
       "category": "PROPERTY",
       "idShort": "MobileRobotHeading",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/MobileRobotHeading/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/MobileRobotHeading/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -5315,10 +5315,10 @@
       "category": "PROPERTY",
       "idShort": "TravelSpeed",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/TravelSpeed/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/TravelSpeed/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -5364,10 +5364,10 @@
       "category": "PROPERTY",
       "idShort": "BatteryLevel",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/BatteryLevel/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/BatteryLevel/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -5413,10 +5413,10 @@
       "category": "PROPERTY",
       "idShort": "ProcessAirPressure",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/ProcessAirPressure/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/ProcessAirPressure/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -5473,10 +5473,10 @@
       "category": "PROPERTY",
       "idShort": "TowerLampRed",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/TowerLampRed/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/TowerLampRed/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -5521,10 +5521,10 @@
       "category": "PROPERTY",
       "idShort": "TowerLampYellow",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/TowerLampYellow/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/TowerLampYellow/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -5569,10 +5569,10 @@
       "category": "PROPERTY",
       "idShort": "TowerLampGreen",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/TowerLampGreen/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/TowerLampGreen/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -5617,10 +5617,10 @@
       "category": "PROPERTY",
       "idShort": "TowerLampBuzzer",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/TowerLampBuzzer/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/TowerLampBuzzer/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -5665,10 +5665,10 @@
       "category": "PROPERTY",
       "idShort": "EmergencyStop",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/EmergencyStop/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/EmergencyStop/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -5713,10 +5713,10 @@
       "category": "PROPERTY",
       "idShort": "SafetyDoorSensor",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/SafetyDoorSensor/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/SafetyDoorSensor/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -5761,10 +5761,10 @@
       "category": "PROPERTY",
       "idShort": "ElectricalPanelDoorSensor",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/ElectricalPanelDoorSensor/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/ElectricalPanelDoorSensor/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -5809,10 +5809,10 @@
       "category": "PROPERTY",
       "idShort": "SafetyDoorLamp",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/SafetyDoorLamp/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/SafetyDoorLamp/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -5857,10 +5857,10 @@
       "category": "PROPERTY",
       "idShort": "PressureSwitch",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/PressureSwitch/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/PressureSwitch/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -5905,10 +5905,10 @@
       "category": "PROPERTY",
       "idShort": "PresenceSensor",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/PresenceSensor/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/PresenceSensor/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -5953,10 +5953,10 @@
       "category": "PROPERTY",
       "idShort": "CylinderPositionSensor",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/CylinderPositionSensor/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/CylinderPositionSensor/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -6001,10 +6001,10 @@
       "category": "PROPERTY",
       "idShort": "SolenoidValveOutput",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/SolenoidValveOutput/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/SolenoidValveOutput/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -6049,10 +6049,10 @@
       "category": "PROPERTY",
       "idShort": "LimitSwitch",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/LimitSwitch/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/LimitSwitch/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -6097,10 +6097,10 @@
       "category": "PROPERTY",
       "idShort": "MotorRunning",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/MotorRunning/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/MotorRunning/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -6145,10 +6145,10 @@
       "category": "PROPERTY",
       "idShort": "MotorForward",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/MotorForward/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/MotorForward/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -6193,10 +6193,10 @@
       "category": "PROPERTY",
       "idShort": "MotorReverse",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/MotorReverse/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/MotorReverse/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -6241,10 +6241,10 @@
       "category": "PROPERTY",
       "idShort": "MotorRotationDirection",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/MotorRotationDirection/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/MotorRotationDirection/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -6288,7 +6288,7 @@
                     "keys": [
                       {
                         "type": "GlobalReference",
-                        "value": "https://aas.tta.or.kr/ids/cd/MotorRotationDirection/1/0/value/CW"
+                        "value": "https://aas.tta.or.kr/ids/cd/MotorRotationDirection/0/1/value/CW"
                       }
                     ]
                   }
@@ -6300,7 +6300,7 @@
                     "keys": [
                       {
                         "type": "GlobalReference",
-                        "value": "https://aas.tta.or.kr/ids/cd/MotorRotationDirection/1/0/value/CCW"
+                        "value": "https://aas.tta.or.kr/ids/cd/MotorRotationDirection/0/1/value/CCW"
                       }
                     ]
                   }
@@ -6317,10 +6317,10 @@
       "category": "VALUE",
       "idShort": "MotorRotationDirection_Value_CW",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/MotorRotationDirection/1/0/value/CW",
+      "id": "https://aas.tta.or.kr/ids/cd/MotorRotationDirection/0/1/value/CW",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -6355,10 +6355,10 @@
       "category": "VALUE",
       "idShort": "MotorRotationDirection_Value_CCW",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/MotorRotationDirection/1/0/value/CCW",
+      "id": "https://aas.tta.or.kr/ids/cd/MotorRotationDirection/0/1/value/CCW",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -6393,10 +6393,10 @@
       "category": "PROPERTY",
       "idShort": "ServoOn",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/ServoOn/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/ServoOn/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -6441,10 +6441,10 @@
       "category": "PROPERTY",
       "idShort": "AxisDriveOn",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/AxisDriveOn/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/AxisDriveOn/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -6489,10 +6489,10 @@
       "category": "PROPERTY",
       "idShort": "LightingOn",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/LightingOn/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/LightingOn/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -6537,10 +6537,10 @@
       "category": "PROPERTY",
       "idShort": "StartSwitch",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/StartSwitch/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/StartSwitch/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -6585,10 +6585,10 @@
       "category": "PROPERTY",
       "idShort": "StopSwitch",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/StopSwitch/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/StopSwitch/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -6633,10 +6633,10 @@
       "category": "PROPERTY",
       "idShort": "ResetSwitch",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/ResetSwitch/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/ResetSwitch/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -6681,10 +6681,10 @@
       "category": "PROPERTY",
       "idShort": "StartSwitchLamp",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/StartSwitchLamp/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/StartSwitchLamp/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -6729,10 +6729,10 @@
       "category": "PROPERTY",
       "idShort": "StopSwitchLamp",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/StopSwitchLamp/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/StopSwitchLamp/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -6777,10 +6777,10 @@
       "category": "PROPERTY",
       "idShort": "ResetSwitchLamp",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/ResetSwitchLamp/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/ResetSwitchLamp/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -6825,10 +6825,10 @@
       "category": "PROPERTY",
       "idShort": "LightCurtain",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/LightCurtain/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/LightCurtain/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -6884,10 +6884,10 @@
       "category": "PROPERTY",
       "idShort": "LightCurtainMuting",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/LightCurtainMuting/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/LightCurtainMuting/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -6932,10 +6932,10 @@
       "category": "PROPERTY",
       "idShort": "LightCurtainReset",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/LightCurtainReset/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/LightCurtainReset/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -6980,10 +6980,10 @@
       "category": "PROPERTY",
       "idShort": "LightCurtainTest",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/LightCurtainTest/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/LightCurtainTest/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -7028,10 +7028,10 @@
       "category": "PROPERTY",
       "idShort": "LightCurtainAuxOutput",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/LightCurtainAuxOutput/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/LightCurtainAuxOutput/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -7076,10 +7076,10 @@
       "category": "PROPERTY",
       "idShort": "SafetyScannerAreaSelect",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/SafetyScannerAreaSelect/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/SafetyScannerAreaSelect/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -7124,10 +7124,10 @@
       "category": "PROPERTY",
       "idShort": "SafetyScannerAuxOutput",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/SafetyScannerAuxOutput/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/SafetyScannerAuxOutput/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -7172,10 +7172,10 @@
       "category": "PROPERTY",
       "idShort": "SafetyScannerWarningOutput",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/SafetyScannerWarningOutput/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/SafetyScannerWarningOutput/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -7220,10 +7220,10 @@
       "category": "PROPERTY",
       "idShort": "SafetyScannerStandby",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/SafetyScannerStandby/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/SafetyScannerStandby/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -7268,10 +7268,10 @@
       "category": "PROPERTY",
       "idShort": "SafetyScannerStart",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/SafetyScannerStart/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/SafetyScannerStart/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -7316,10 +7316,10 @@
       "category": "PROPERTY",
       "idShort": "IoWordValue",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/IoWordValue/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/IoWordValue/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -7364,10 +7364,10 @@
       "category": "PROPERTY",
       "idShort": "CommandAuto",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/CommandAuto/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/CommandAuto/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -7412,10 +7412,10 @@
       "category": "PROPERTY",
       "idShort": "CommandManual",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/CommandManual/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/CommandManual/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -7460,10 +7460,10 @@
       "category": "PROPERTY",
       "idShort": "CommandHome",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/CommandHome/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/CommandHome/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -7508,10 +7508,10 @@
       "category": "PROPERTY",
       "idShort": "CommandDry",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/CommandDry/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/CommandDry/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -7556,10 +7556,10 @@
       "category": "PROPERTY",
       "idShort": "CommandReset",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/CommandReset/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/CommandReset/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -7604,10 +7604,10 @@
       "category": "PROPERTY",
       "idShort": "CommandStart",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/CommandStart/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/CommandStart/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -7652,10 +7652,10 @@
       "category": "PROPERTY",
       "idShort": "CommandStop",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/CommandStop/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/CommandStop/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -7700,10 +7700,10 @@
       "category": "PROPERTY",
       "idShort": "CommandStepRun",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/CommandStepRun/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/CommandStepRun/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -7748,10 +7748,10 @@
       "category": "PROPERTY",
       "idShort": "CommandStepPlus",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/CommandStepPlus/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/CommandStepPlus/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -7796,10 +7796,10 @@
       "category": "PROPERTY",
       "idShort": "DeviceReady",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/DeviceReady/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/DeviceReady/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -7844,10 +7844,10 @@
       "category": "PROPERTY",
       "idShort": "DeviceError",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/DeviceError/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/DeviceError/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -7892,10 +7892,10 @@
       "category": "PROPERTY",
       "idShort": "DeviceWarning",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/DeviceWarning/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/DeviceWarning/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -7940,10 +7940,10 @@
       "category": "PROPERTY",
       "idShort": "ErrorResetInput",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/ErrorResetInput/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/ErrorResetInput/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -7988,10 +7988,10 @@
       "category": "PROPERTY",
       "idShort": "JudgementOK",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/JudgementOK/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/JudgementOK/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -8036,10 +8036,10 @@
       "category": "PROPERTY",
       "idShort": "JudgementNG",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/JudgementNG/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/JudgementNG/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -8084,10 +8084,10 @@
       "category": "PROPERTY",
       "idShort": "GaugeMeasuring",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/GaugeMeasuring/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/GaugeMeasuring/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -8132,10 +8132,10 @@
       "category": "PROPERTY",
       "idShort": "GaugeStart",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/GaugeStart/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/GaugeStart/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -8180,10 +8180,10 @@
       "category": "PROPERTY",
       "idShort": "GaugeZeroSet",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/GaugeZeroSet/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/GaugeZeroSet/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -8228,10 +8228,10 @@
       "category": "PROPERTY",
       "idShort": "GaugeRecall",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/GaugeRecall/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/GaugeRecall/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -8276,10 +8276,10 @@
       "category": "PROPERTY",
       "idShort": "GaugeSpInput",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/GaugeSpInput/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/GaugeSpInput/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -8324,10 +8324,10 @@
       "category": "PROPERTY",
       "idShort": "GaugeSpOutput",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/GaugeSpOutput/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/GaugeSpOutput/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -8372,10 +8372,10 @@
       "category": "PROPERTY",
       "idShort": "ScrewdriverCountDone",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/ScrewdriverCountDone/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/ScrewdriverCountDone/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -8420,10 +8420,10 @@
       "category": "PROPERTY",
       "idShort": "ScrewdriverLock",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/ScrewdriverLock/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/ScrewdriverLock/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -8468,10 +8468,10 @@
       "category": "PROPERTY",
       "idShort": "ScrewdriverTorqueUp",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/ScrewdriverTorqueUp/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/ScrewdriverTorqueUp/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -8516,10 +8516,10 @@
       "category": "PROPERTY",
       "idShort": "ScrewdriverMultiSequence",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/ScrewdriverMultiSequence/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/ScrewdriverMultiSequence/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -8564,10 +8564,10 @@
       "category": "PROPERTY",
       "idShort": "ScrewdriverPresetSelect",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/ScrewdriverPresetSelect/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/ScrewdriverPresetSelect/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -8612,10 +8612,10 @@
       "category": "PROPERTY",
       "idShort": "FasteningOK",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/FasteningOK/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/FasteningOK/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -8660,10 +8660,10 @@
       "category": "PROPERTY",
       "idShort": "ScrewEmpty",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/ScrewEmpty/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/ScrewEmpty/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -8708,10 +8708,10 @@
       "category": "PROPERTY",
       "idShort": "RobotAlarmReset",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/RobotAlarmReset/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/RobotAlarmReset/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -8756,10 +8756,10 @@
       "category": "PROPERTY",
       "idShort": "RobotExternalStart",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/RobotExternalStart/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/RobotExternalStart/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -8804,10 +8804,10 @@
       "category": "PROPERTY",
       "idShort": "RobotRemoteModeSelected",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/RobotRemoteModeSelected/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/RobotRemoteModeSelected/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -8852,10 +8852,10 @@
       "category": "PROPERTY",
       "idShort": "MarkerTrigger",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/MarkerTrigger/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/MarkerTrigger/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -8900,10 +8900,10 @@
       "category": "PROPERTY",
       "idShort": "MarkerTriggerReady",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/MarkerTriggerReady/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/MarkerTriggerReady/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -8948,10 +8948,10 @@
       "category": "PROPERTY",
       "idShort": "MarkerPrinting",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/MarkerPrinting/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/MarkerPrinting/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -8996,10 +8996,10 @@
       "category": "PROPERTY",
       "idShort": "MarkerPrintDone",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/MarkerPrintDone/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/MarkerPrintDone/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -9044,10 +9044,10 @@
       "category": "PROPERTY",
       "idShort": "MarkerLaserExcited",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/MarkerLaserExcited/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/MarkerLaserExcited/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -9092,10 +9092,10 @@
       "category": "PROPERTY",
       "idShort": "MarkerJobChangeReady",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/MarkerJobChangeReady/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/MarkerJobChangeReady/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -9140,10 +9140,10 @@
       "category": "PROPERTY",
       "idShort": "MarkerJobNoConfirm",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/MarkerJobNoConfirm/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/MarkerJobNoConfirm/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -9188,10 +9188,10 @@
       "category": "PROPERTY",
       "idShort": "MarkerCharacterConfirm",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/MarkerCharacterConfirm/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/MarkerCharacterConfirm/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -9236,10 +9236,10 @@
       "category": "PROPERTY",
       "idShort": "MarkerConfirmed",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/MarkerConfirmed/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/MarkerConfirmed/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -9284,10 +9284,10 @@
       "category": "PROPERTY",
       "idShort": "MarkerDistanceLaserReady",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/MarkerDistanceLaserReady/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/MarkerDistanceLaserReady/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -9332,10 +9332,10 @@
       "category": "PROPERTY",
       "idShort": "MarkerEncoderInput",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/MarkerEncoderInput/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/MarkerEncoderInput/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -9380,10 +9380,10 @@
       "category": "PROPERTY",
       "idShort": "MarkerSelectBits",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/MarkerSelectBits/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/MarkerSelectBits/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -9428,10 +9428,10 @@
       "category": "PROPERTY",
       "idShort": "NumberOfAxes",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/NumberOfAxes/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/NumberOfAxes/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -9487,10 +9487,10 @@
       "category": "PROPERTY",
       "idShort": "CylinderCount",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/CylinderCount/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/CylinderCount/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -9535,10 +9535,10 @@
       "category": "PROPERTY",
       "idShort": "ClampCount",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/ClampCount/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/ClampCount/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -9583,10 +9583,10 @@
       "category": "PROPERTY",
       "idShort": "ConveyorCount",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/ConveyorCount/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/ConveyorCount/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -9631,10 +9631,10 @@
       "category": "PROPERTY",
       "idShort": "FanCount",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/FanCount/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/FanCount/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -9679,10 +9679,10 @@
       "category": "PROPERTY",
       "idShort": "LiftCount",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/LiftCount/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/LiftCount/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -9727,10 +9727,10 @@
       "category": "PROPERTY",
       "idShort": "LightCount",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/LightCount/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/LightCount/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -9775,10 +9775,10 @@
       "category": "PROPERTY",
       "idShort": "SensorCount",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/SensorCount/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/SensorCount/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -9823,10 +9823,10 @@
       "category": "PROPERTY",
       "idShort": "SpindleCount",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/SpindleCount/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/SpindleCount/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -9871,10 +9871,10 @@
       "category": "PROPERTY",
       "idShort": "StopperCount",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/StopperCount/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/StopperCount/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -9919,10 +9919,10 @@
       "category": "PROPERTY",
       "idShort": "TableCount",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/TableCount/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/TableCount/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -9967,10 +9967,10 @@
       "category": "PROPERTY",
       "idShort": "StoreCount",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/StoreCount/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/StoreCount/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -10015,10 +10015,10 @@
       "category": "PROPERTY",
       "idShort": "TierCount",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/TierCount/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/TierCount/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -10063,10 +10063,10 @@
       "category": "PROPERTY",
       "idShort": "RowCount",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/RowCount/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/RowCount/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -10111,10 +10111,10 @@
       "category": "PROPERTY",
       "idShort": "ColumnCount",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/ColumnCount/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/ColumnCount/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -10159,10 +10159,10 @@
       "category": "PROPERTY",
       "idShort": "LaneCount",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/LaneCount/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/LaneCount/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -10207,10 +10207,10 @@
       "category": "PROPERTY",
       "idShort": "VacuumEjectorCount",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/VacuumEjectorCount/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/VacuumEjectorCount/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -10255,10 +10255,10 @@
       "category": "PROPERTY",
       "idShort": "GaugeChannelCount",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/GaugeChannelCount/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/GaugeChannelCount/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -10303,10 +10303,10 @@
       "category": "PROPERTY",
       "idShort": "StoragePositionCount",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/StoragePositionCount/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/StoragePositionCount/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -10351,10 +10351,10 @@
       "category": "PROPERTY",
       "idShort": "SensorsPerPosition",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/SensorsPerPosition/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/SensorsPerPosition/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -10399,10 +10399,10 @@
       "category": "PROPERTY",
       "idShort": "WordsPerPosition",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/WordsPerPosition/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/WordsPerPosition/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -10447,10 +10447,10 @@
       "category": "PROPERTY",
       "idShort": "MarkerIoBitCount",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/MarkerIoBitCount/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/MarkerIoBitCount/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -10495,10 +10495,10 @@
       "category": "PROPERTY",
       "idShort": "AxisTypeCode",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/AxisTypeCode/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/AxisTypeCode/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -10543,10 +10543,10 @@
       "category": "PROPERTY",
       "idShort": "IoNodeType",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/IoNodeType/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/IoNodeType/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -10591,10 +10591,10 @@
       "category": "PROPERTY",
       "idShort": "IoDirection",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/IoDirection/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/IoDirection/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -10638,7 +10638,7 @@
                     "keys": [
                       {
                         "type": "GlobalReference",
-                        "value": "https://aas.tta.or.kr/ids/cd/IoDirection/1/0/value/1"
+                        "value": "https://aas.tta.or.kr/ids/cd/IoDirection/0/1/value/1"
                       }
                     ]
                   }
@@ -10650,7 +10650,7 @@
                     "keys": [
                       {
                         "type": "GlobalReference",
-                        "value": "https://aas.tta.or.kr/ids/cd/IoDirection/1/0/value/2"
+                        "value": "https://aas.tta.or.kr/ids/cd/IoDirection/0/1/value/2"
                       }
                     ]
                   }
@@ -10667,10 +10667,10 @@
       "category": "VALUE",
       "idShort": "IoDirection_Value_1",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/IoDirection/1/0/value/1",
+      "id": "https://aas.tta.or.kr/ids/cd/IoDirection/0/1/value/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -10705,10 +10705,10 @@
       "category": "VALUE",
       "idShort": "IoDirection_Value_2",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/IoDirection/1/0/value/2",
+      "id": "https://aas.tta.or.kr/ids/cd/IoDirection/0/1/value/2",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -10743,10 +10743,10 @@
       "category": "PROPERTY",
       "idShort": "ServoMotorList",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/ServoMotorList/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/ServoMotorList/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -10791,10 +10791,10 @@
       "category": "PROPERTY",
       "idShort": "DriveType",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/DriveType/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/DriveType/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -10839,10 +10839,10 @@
       "category": "PROPERTY",
       "idShort": "ComponentModel",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/ComponentModel/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/ComponentModel/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -10887,10 +10887,10 @@
       "category": "PROPERTY",
       "idShort": "ComponentManufacturer",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/ComponentManufacturer/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/ComponentManufacturer/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -10935,10 +10935,10 @@
       "category": "PROPERTY",
       "idShort": "RobotMass",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/RobotMass/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/RobotMass/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -10984,10 +10984,10 @@
       "category": "PROPERTY",
       "idShort": "VehicleMass",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/VehicleMass/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/VehicleMass/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -11033,10 +11033,10 @@
       "category": "PROPERTY",
       "idShort": "MaximumPayload",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/MaximumPayload/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/MaximumPayload/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -11082,10 +11082,10 @@
       "category": "PROPERTY",
       "idShort": "MaximumReach",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/MaximumReach/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/MaximumReach/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -11151,10 +11151,10 @@
       "category": "PROPERTY",
       "idShort": "HorizontalReach",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/HorizontalReach/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/HorizontalReach/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -11209,10 +11209,10 @@
       "category": "PROPERTY",
       "idShort": "VerticalReach",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/VerticalReach/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/VerticalReach/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -11267,10 +11267,10 @@
       "category": "PROPERTY",
       "idShort": "PositionRepeatability",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/PositionRepeatability/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/PositionRepeatability/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -11336,10 +11336,10 @@
       "category": "PROPERTY",
       "idShort": "MaximumRotationSpeed",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/MaximumRotationSpeed/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/MaximumRotationSpeed/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -11385,10 +11385,10 @@
       "category": "PROPERTY",
       "idShort": "MaximumTravelSpeed",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/MaximumTravelSpeed/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/MaximumTravelSpeed/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -11434,10 +11434,10 @@
       "category": "PROPERTY",
       "idShort": "BodyLength",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/BodyLength/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/BodyLength/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -11503,10 +11503,10 @@
       "category": "PROPERTY",
       "idShort": "BodyWidth",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/BodyWidth/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/BodyWidth/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -11572,10 +11572,10 @@
       "category": "PROPERTY",
       "idShort": "BodyHeight",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/BodyHeight/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/BodyHeight/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -11641,10 +11641,10 @@
       "category": "PROPERTY",
       "idShort": "OperatingTemperatureMin",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/OperatingTemperatureMin/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/OperatingTemperatureMin/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -11699,10 +11699,10 @@
       "category": "PROPERTY",
       "idShort": "OperatingTemperatureMax",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/OperatingTemperatureMax/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/OperatingTemperatureMax/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -11757,10 +11757,10 @@
       "category": "PROPERTY",
       "idShort": "AmbientHumidityRange",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/AmbientHumidityRange/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/AmbientHumidityRange/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -11805,10 +11805,10 @@
       "category": "PROPERTY",
       "idShort": "DegreeOfProtection",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/DegreeOfProtection/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/DegreeOfProtection/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -11864,10 +11864,10 @@
       "category": "PROPERTY",
       "idShort": "MountingOrientation",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/MountingOrientation/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/MountingOrientation/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -11912,10 +11912,10 @@
       "category": "PROPERTY",
       "idShort": "TypicalPowerConsumption",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/TypicalPowerConsumption/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/TypicalPowerConsumption/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -11972,10 +11972,10 @@
       "category": "PROPERTY",
       "idShort": "PowerRequirement",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/PowerRequirement/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/PowerRequirement/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -12021,10 +12021,10 @@
       "category": "PROPERTY",
       "idShort": "ApplicableControllers",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/ApplicableControllers/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/ApplicableControllers/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -12069,10 +12069,10 @@
       "category": "PROPERTY",
       "idShort": "IpAddress",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/IpAddress/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/IpAddress/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -12117,10 +12117,10 @@
       "category": "PROPERTY",
       "idShort": "CommunicationPort",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/CommunicationPort/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/CommunicationPort/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -12165,10 +12165,10 @@
       "category": "PROPERTY",
       "idShort": "GatewayChannel",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/GatewayChannel/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/GatewayChannel/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -12213,10 +12213,10 @@
       "category": "PROPERTY",
       "idShort": "OpcUaEndpoint",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/OpcUaEndpoint/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/OpcUaEndpoint/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -12261,10 +12261,10 @@
       "category": "PROPERTY",
       "idShort": "LineId",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/LineId/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/LineId/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -12309,10 +12309,10 @@
       "category": "PROPERTY",
       "idShort": "SiteCellLabel",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/SiteCellLabel/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/SiteCellLabel/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -12357,10 +12357,10 @@
       "category": "PROPERTY",
       "idShort": "ServedEquipmentId",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/ServedEquipmentId/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/ServedEquipmentId/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -12405,10 +12405,10 @@
       "category": "PROPERTY",
       "idShort": "PlcUnit",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/PlcUnit/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/PlcUnit/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -12453,10 +12453,10 @@
       "category": "PROPERTY",
       "idShort": "PlcActions",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/PlcActions/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/PlcActions/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -12501,10 +12501,10 @@
       "category": "COLLECTION",
       "idShort": "ActualOperationalData",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/ActualOperationalData/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/ActualOperationalData/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -12559,10 +12559,10 @@
       "category": "COLLECTION",
       "idShort": "Alarm",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/Alarm/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/Alarm/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -12617,10 +12617,10 @@
       "category": "COLLECTION",
       "idShort": "EquipmentStatus",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/EquipmentStatus/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/EquipmentStatus/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -12664,10 +12664,10 @@
       "category": "COLLECTION",
       "idShort": "OperatingInfo",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/OperatingInfo/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/OperatingInfo/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -12711,10 +12711,10 @@
       "category": "COLLECTION",
       "idShort": "ProductionCycle",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/ProductionCycle/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/ProductionCycle/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -12758,10 +12758,10 @@
       "category": "COLLECTION",
       "idShort": "Tracking",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/Tracking/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/Tracking/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -12805,10 +12805,10 @@
       "category": "COLLECTION",
       "idShort": "ProductionOrder",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/ProductionOrder/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/ProductionOrder/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -12852,10 +12852,10 @@
       "category": "COLLECTION",
       "idShort": "ProductionResult",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/ProductionResult/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/ProductionResult/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -12899,10 +12899,10 @@
       "category": "COLLECTION",
       "idShort": "ProcessGroup",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/ProcessGroup/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/ProcessGroup/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -12946,10 +12946,10 @@
       "category": "COLLECTION",
       "idShort": "Transfer",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/Transfer/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/Transfer/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -12993,10 +12993,10 @@
       "category": "COLLECTION",
       "idShort": "Inspection",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/Inspection/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/Inspection/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -13040,10 +13040,10 @@
       "category": "COLLECTION",
       "idShort": "MarkingJob",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/MarkingJob/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/MarkingJob/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -13087,10 +13087,10 @@
       "category": "COLLECTION",
       "idShort": "MarkerIo",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/MarkerIo/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/MarkerIo/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -13134,10 +13134,10 @@
       "category": "COLLECTION",
       "idShort": "Material",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/Material/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/Material/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -13181,10 +13181,10 @@
       "category": "COLLECTION",
       "idShort": "StorageEvents",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/StorageEvents/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/StorageEvents/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -13228,10 +13228,10 @@
       "category": "COLLECTION",
       "idShort": "StorageInEvent",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/StorageInEvent/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/StorageInEvent/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -13275,10 +13275,10 @@
       "category": "COLLECTION",
       "idShort": "StorageOutEvent",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/StorageOutEvent/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/StorageOutEvent/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -13322,10 +13322,10 @@
       "category": "COLLECTION",
       "idShort": "StorageSlots",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/StorageSlots/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/StorageSlots/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -13369,10 +13369,10 @@
       "category": "COLLECTION",
       "idShort": "StorageSlot",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/StorageSlot/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/StorageSlot/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -13416,10 +13416,10 @@
       "category": "COLLECTION",
       "idShort": "Occupancy",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/Occupancy/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/Occupancy/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -13463,10 +13463,10 @@
       "category": "COLLECTION",
       "idShort": "OccupancySummary",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/OccupancySummary/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/OccupancySummary/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -13510,10 +13510,10 @@
       "category": "COLLECTION",
       "idShort": "Stock",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/Stock/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/Stock/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -13557,10 +13557,10 @@
       "category": "COLLECTION",
       "idShort": "Buffer",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/Buffer/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/Buffer/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -13604,10 +13604,10 @@
       "category": "COLLECTION",
       "idShort": "ShuttleStation",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/ShuttleStation/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/ShuttleStation/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -13651,10 +13651,10 @@
       "category": "COLLECTION",
       "idShort": "PalletSensing",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/PalletSensing/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/PalletSensing/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -13698,10 +13698,10 @@
       "category": "COLLECTION",
       "idShort": "Conveyor",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/Conveyor/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/Conveyor/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -13745,10 +13745,10 @@
       "category": "COLLECTION",
       "idShort": "TransferUnit",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/TransferUnit/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/TransferUnit/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -13792,10 +13792,10 @@
       "category": "COLLECTION",
       "idShort": "TransferHead",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/TransferHead/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/TransferHead/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -13839,10 +13839,10 @@
       "category": "COLLECTION",
       "idShort": "WorkTable",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/WorkTable/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/WorkTable/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -13886,10 +13886,10 @@
       "category": "COLLECTION",
       "idShort": "Lift",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/Lift/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/Lift/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -13933,10 +13933,10 @@
       "category": "COLLECTION",
       "idShort": "PneumaticCylinder",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/PneumaticCylinder/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/PneumaticCylinder/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -13980,10 +13980,10 @@
       "category": "COLLECTION",
       "idShort": "VacuumUnit",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/VacuumUnit/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/VacuumUnit/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -14027,10 +14027,10 @@
       "category": "COLLECTION",
       "idShort": "DriveUnit",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/DriveUnit/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/DriveUnit/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -14074,10 +14074,10 @@
       "category": "COLLECTION",
       "idShort": "Fan",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/Fan/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/Fan/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -14121,10 +14121,10 @@
       "category": "COLLECTION",
       "idShort": "Screwdriver",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/Screwdriver/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/Screwdriver/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -14168,10 +14168,10 @@
       "category": "COLLECTION",
       "idShort": "BoltFeeder",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/BoltFeeder/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/BoltFeeder/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -14215,10 +14215,10 @@
       "category": "COLLECTION",
       "idShort": "Gauge",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/Gauge/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/Gauge/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -14262,10 +14262,10 @@
       "category": "COLLECTION",
       "idShort": "Camera",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/Camera/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/Camera/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -14309,10 +14309,10 @@
       "category": "COLLECTION",
       "idShort": "Lighting",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/Lighting/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/Lighting/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -14356,10 +14356,10 @@
       "category": "COLLECTION",
       "idShort": "OperatorPanel",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/OperatorPanel/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/OperatorPanel/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -14403,10 +14403,10 @@
       "category": "COLLECTION",
       "idShort": "TowerLamp",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/TowerLamp/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/TowerLamp/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -14450,10 +14450,10 @@
       "category": "COLLECTION",
       "idShort": "SafetyIo",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/SafetyIo/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/SafetyIo/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -14497,10 +14497,10 @@
       "category": "COLLECTION",
       "idShort": "ControlCommand",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/ControlCommand/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/ControlCommand/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -14544,10 +14544,10 @@
       "category": "COLLECTION",
       "idShort": "IoImage",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/IoImage/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/IoImage/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -14591,10 +14591,10 @@
       "category": "COLLECTION",
       "idShort": "IoNode",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/IoNode/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/IoNode/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -14638,10 +14638,10 @@
       "category": "COLLECTION",
       "idShort": "ServoAxis",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/ServoAxis/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/ServoAxis/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -14685,10 +14685,10 @@
       "category": "COLLECTION",
       "idShort": "RobotStatus",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/RobotStatus/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/RobotStatus/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -14732,10 +14732,10 @@
       "category": "COLLECTION",
       "idShort": "RobotAxes",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/RobotAxes/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/RobotAxes/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -14790,10 +14790,10 @@
       "category": "COLLECTION",
       "idShort": "RobotAxis",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/RobotAxis/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/RobotAxis/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -14848,10 +14848,10 @@
       "category": "COLLECTION",
       "idShort": "Tcp",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/Tcp/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/Tcp/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -14895,10 +14895,10 @@
       "category": "COLLECTION",
       "idShort": "MobileRobotDocking",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/MobileRobotDocking/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/MobileRobotDocking/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -14942,10 +14942,10 @@
       "category": "QUALIFIER_TYPE",
       "idShort": "DataSource",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/DataSource/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/DataSource/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -14990,10 +14990,10 @@
       "category": "QUALIFIER_TYPE",
       "idShort": "Provisional",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/Provisional/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/Provisional/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -15038,10 +15038,10 @@
       "category": "QUALIFIER_TYPE",
       "idShort": "UpdateIntervalSec",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/UpdateIntervalSec/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/UpdateIntervalSec/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {
@@ -15087,10 +15087,10 @@
       "category": "QUALIFIER_TYPE",
       "idShort": "ValuePath",
       "administration": {
-        "version": "1",
-        "revision": "0"
+        "version": "0",
+        "revision": "1"
       },
-      "id": "https://aas.tta.or.kr/ids/cd/ValuePath/1/0",
+      "id": "https://aas.tta.or.kr/ids/cd/ValuePath/0/1",
       "embeddedDataSpecifications": [
         {
           "dataSpecification": {

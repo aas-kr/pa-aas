@@ -3,7 +3,7 @@
 pack:
   name: PA-AAS Template Pack
   version: "v0.1"
-  date: "2026-12-03"
+  date: "2026-12-07"
   status: draft
   author: "TTA (Telecommunications Technology Association, 한국정보통신기술협회)"
   repository: "https://github.com/aas-kr/pa-aas"
@@ -24,9 +24,9 @@ dictionary:
   dir: dictionary/
   name: PA-AAS Data Dictionary
   release: "v0.1"
-  generated: "2026-12-03"
+  generated: "2026-12-07"
   namespace: "https://aas.tta.or.kr/"
-  namespace_confirmed: false
+  namespace_confirmed: true
   rows: 283
   concept_descriptions: 305
   mapping_rows: 544

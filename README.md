@@ -5,10 +5,10 @@
 전북 Physical AI project(피지컬AI 과제)에서 제조 설비의 AAS(Asset Administration Shell, 자산관리셸)를 같은 방식으로 쓰기 위해 만드는 **Template pack(템플릿 팩)** 이다.
 이미 발표된 Submodel template(서브모델 서식)과 Identifier(식별자)를 먼저 쓰고, 거기에 없는 것만 Data dictionary(데이터 사전)로 채운다.
 
-Version(판) `v0.1` · Generated(생성일) 2026-12-03. 
+Version(판) `v0.1` · Generated(생성일) 2026-12-07. 
 Status(상태): **Draft(초안) — 합의 전. 구성 · 식별자 · Definition(뜻풀이)이 바뀔 수 있다.**
 
-> ⚠ **TTA identifier namespace(식별자 네임스페이스) `https://aas.tta.or.kr/`는 Provisional(가안)** 이며, 확정되면 식별자가 바뀔 수 있으므로 시스템에 고정해 넣지 말 것.
+> **TTA identifier namespace(식별자 네임스페이스) `https://aas.tta.or.kr/` — Confirmed(확정, 2026-12-07).** 판 표기는 초안 기간 동안 모두 `0/1`이다. 내용(이름 · 뜻풀이 · 요소)은 초안이라 합의 과정에서 바뀔 수 있다.
 
 ## Contents(들어 있는 것)
 
@@ -82,3 +82,4 @@ Profile rule(프로파일 규칙) · Checker(검사기) · Example(예시) · Au
 |---|---|
 | v0.1 | 저장소 이름을 `pa-aas-dictionary`에서 `pa-aas`로 바꾸고, 사전 파일을 저장소 맨 위에서 `dictionary/` 폴더로 옮겼다(파일 주소가 바뀐다). IDTA 서식 6종을 더했다 |
 | v0.1 (2026-12-07 추가) | PA 특화 서브모델 6종의 초안을 `pa-sm/`에 더했다. 서식 폴더의 이름을 `templates`에서 `common-sm`으로 바꿨다(파일 주소가 바뀐다) — 저장소가 `dictionary/` · `common-sm/` · `pa-sm/` 세 갈래가 됐다 |
+| v0.1 (2026-12-07 식별자) | **사전의 TTA 식별자 끝을 `/1/0`에서 `/0/1`로 바꿨다(식별자가 바뀐다)** — 초안 기간의 판 표기를 사전 · PA 특화 서브모델 · 온톨로지 모두 `0/1`(= v0.1)로 맞췄다. 이름과 뜻은 그대로다. 규칙은 `dictionary/README.md`의 식별자 원칙 5 |
